@@ -14,6 +14,6 @@ jobs:
         with:
           fetch-depth: 0
       - uses: gitLeaks/gitLeaks-action@v2
-      env:
-        GITHUB_TOKEN: ${{ secrets.GitHub_TOKEN }}
-        GITLEAKS_LICENSE: ${{ secrets.GitLeaks_LICENSE }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GitHub_TOKEN }}
+          GITLEAKS_LICENSE: ${{ secrets.GitLeaks_LICENSE }}
